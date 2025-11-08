@@ -1,0 +1,28 @@
+# Web Framework
+Flask==3.0.0
+flask-cors==4.0.0
+
+# Computer Vision
+opencv-python-headless==4.8.1.78
+numpy==1.24.3
+
+# HTTP Requests
+requests==2.31.0
+
+# Database
+psycopg2-binary==2.9.9
+geopandas==0.14.1
+
+# Environment Variables
+python-dotenv==1.0.0
+
+# Image Processing
+Pillow==10.1.0
+
+# Deep Learning (나중에 YOLO 사용 시)
+# ultralytics==8.0.0
+# torch==2.1.0
+# torchvision==0.16.0
+
+# Production Server
+gunicorn==21.2.0
